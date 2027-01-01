@@ -1,0 +1,5 @@
+# One UVM test per line, optionally followed by -seed and a decimal seed.
+and_gate_directed_test
+and_gate_random_test -seed 1
+and_gate_random_test -seed 2
+and_gate_test -seed 3
